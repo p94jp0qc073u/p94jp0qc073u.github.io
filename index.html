@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>54精品吃瓜探花 | 城市生活趣味观察与热门话题解析</title>
+<meta name="description" content="54精品吃瓜探花是聚焦城市生活趣味观察的品牌官网，汇聚热门话题解析、生活资讯点评与精选内容推荐，带你轻松看懂身边新鲜事。">
+<meta name="keywords" content="54精品吃瓜探花,吃瓜,探花,生活观察,热门话题,资讯点评,精选内容">
+<link rel="canonical" href="https://www.example54.com/">
+<meta property="og:title" content="54精品吃瓜探花 | 城市生活趣味观察与热门话题解析">
+<meta property="og:description" content="54精品吃瓜探花带你轻松看懂身边新鲜事，汇聚热门话题解析与精选内容推荐。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#2f4fd8;
+  --primary-deep:#1c2f8a;
+  --accent:#f2703f;
+  --accent-soft:#ffe6da;
+  --ink:#18203a;
+  --ink-soft:#4b5573;
+  --line:#dfe3ef;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(28,47,138,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:92%;max-width:1160px;margin:0 auto}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+  background:var(--primary);color:#fff;font-weight:600;border:2px solid transparent;
+  cursor:pointer;transition:.25s;font-size:.95rem;
+}
+.btn:hover,.btn:focus-visible{background:var(--primary-deep);transform:translateY(-2px);outline:none}
+.btn.ghost{background:transparent;color:var(--primary);border-color:var(--primary)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--primary);color:#fff}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.6rem;
+}
+h1,h2,h3{line-height:1.35;font-weight:800}
+h2{font-size:clamp(1.45rem,3.2vw,2.1rem);margin-bottom:.6rem}
+h3{font-size:1.12rem}
+p{color:var(--ink-soft)}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--primary-deep)}
+.brand .mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;font-size:.95rem;letter-spacing:0;
+}
+.nav-links{display:flex;gap:1.6rem;font-size:.95rem;font-weight:600}
+.nav-links a{position:relative;padding:.25rem 0;color:var(--ink-soft);transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary)}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--accent);transition:.25s;border-radius:2px;
+}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.7rem}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .9rem}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:.9rem;width:130px;color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--primary);color:#fff;width:30px;height:30px;border-radius:50%;
+  cursor:pointer;font-size:.85rem;display:grid;place-items:center;transition:.2s;
+}
+.search-box button:hover{background:var(--accent)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;cursor:pointer;font-size:1.1rem;color:var(--primary-deep);
+}
+.nav-mobile{display:none}
+@media(max-width:900px){
+  .nav-links{display:none}
+  .menu-toggle{display:block}
+  .search-box{display:none}
+  .nav-mobile.open{display:flex;flex-direction:column;padding:.6rem 0 1rem;gap:.2rem;border-top:1px solid var(--line)}
+  .nav-mobile a{padding:.65rem .4rem;font-weight:600;color:var(--ink-soft);border-radius:8px}
+  .nav-mobile a:hover{background:var(--bg);color:var(--primary)}
+  .nav-mobile .msearch{display:flex;margin-top:.4rem}
+  .nav-mobile .msearch input{flex:1;border:1px solid var(--line);border-radius:10px 0 0 10px;padding:.55rem .7rem;font-family:inherit;outline:none}
+  .nav-mobile .msearch button{border:none;background:var(--primary);color:#fff;border-radius:0 10px 10px 0;padding:0 1rem;cursor:pointer}
+}
+
+/* ===== hero ===== */
+.hero{position:relative;overflow:hidden;padding:4.2rem 0 3.6rem;background:linear-gradient(160deg,#eef1ff 0%,#f7f6ff 55%,#fff2ea 100%)}
+.hero::before{
+  content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,79,216,.16),transparent 70%);
+  top:-140px;right:-100px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;position:relative}
+.hero h1{font-size:clamp(2rem,4.6vw,3.15rem);letter-spacing:-.01em;margin-bottom:1rem}
+.hero h1 span{color:var(--primary)}
+.hero p.lead{font-size:1.05rem;max-width:34rem;margin-bottom:1.6rem}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--primary-deep)}
+.hero-stats small{color:var(--ink-soft);font-size:.85rem}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-badge{
+  position:absolute;bottom:-16px;left:-12px;background:#fff;border-radius:14px;
+  padding:.8rem 1.1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:600;color:var(--primary-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-media{order:-1}
+  .hero-badge{left:auto;right:8px}
+}
+
+/* ===== section base ===== */
+section{padding:4rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-head p{font-size:1rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:2rem}}
+
+/* ===== about / value ===== */
+.value-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem}
+.value-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:.25s;
+}
+.value-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(47,79,216,.3)}
+.value-card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.value-card p{font-size:.93rem}
+
+/* ===== filter / topics ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.topic-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;
+}
+.topic-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.topic-card img{aspect-ratio:16/10;object-fit:cover;transition:.4s}
+.topic-card:hover img{transform:scale(1.04)}
+.topic-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.topic-tag{font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:.05em;margin-bottom:.4rem}
+.topic-body h3{margin-bottom:.5rem;font-size:1.05rem}
+.topic-body p{font-size:.9rem;flex:1}
+.topic-meta{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.8rem;color:#8892aa}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-family:inherit;font-weight:600;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.no-result{display:none;padding:2.5rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ===== editorial / insights ===== */
+.insight-list{display:grid;gap:1.1rem}
+.insight{
+  background:#fff;border-left:4px solid var(--primary);border-radius:12px;padding:1.2rem 1.4rem;
+  display:flex;gap:1.1rem;align-items:flex-start;box-shadow:0 4px 14px rgba(28,47,138,.05);transition:.2s;
+}
+.insight:hover{transform:translateX(4px)}
+.insight .num{font-weight:800;color:var(--primary);font-size:1.2rem;min-width:1.8rem}
+.insight h3{font-size:1rem;margin-bottom:.3rem}
+.insight p{font-size:.9rem}
+
+/* ===== people / stars ===== */
+.people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.person{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  text-align:center;transition:.25s;
+}
+.person:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.person img{width:82px;height:82px;border-radius:50%;object-fit:cover;margin:0 auto .9rem}
+.person h3{font-size:1rem;margin-bottom:.2rem}
+.person .role{font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.6rem}
+.person p{font-size:.88rem}
+
+/* ===== faq ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.1rem 1.3rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;align-items:center;transition:.2s;
+}
+.faq-q:hover{color:var(--primary)}
+.faq-q .sign{font-size:1.3rem;color:var(--primary);transition:.25s;line-height:1;flex:none}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem}
+.faq-a p{font-size:.9rem;padding-bottom:1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ===== newsletter / CTA ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-deep),var(--primary) 60%,#4a63d8);
+  color:#fff;border-radius:22px;padding:2.8rem 2.2rem;position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;width:300px;height:300px;border-radius:50%;
+  background:rgba(255,255,255,.08);right:-80px;top:-90px;
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.85);max-width:36rem}
+.cta-form{display:flex;gap:.7rem;margin-top:1.4rem;flex-wrap:wrap;position:relative;z-index:2}
+.cta-form input{
+  flex:1;min-width:200px;padding:.75rem 1.1rem;border-radius:999px;border:none;outline:none;
+  font-family:inherit;font-size:.95rem;
+}
+.cta-form .btn{background:var(--accent);border-color:var(--accent)}
+.cta-form .btn:hover{background:#d95c2c}
+.form-note{margin-top:.8rem;font-size:.85rem;color:rgba(255,255,255,.9);min-height:1.2em}
+
+/* ===== footer ===== */
+.site-footer{background:#131a30;color:#a9b3cd;padding:3.2rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2.2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.site-footer p{color:#a9b3cd;font-size:.88rem}
+.site-footer li{margin-bottom:.5rem;font-size:.88rem}
+.site-footer a{transition:.2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.3rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr}}
+
+/* ===== toast & backtop ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:#18203a;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--accent)}
+:focus-visible{outline:3px solid rgba(242,112,63,.6);outline-offset:2px}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"54精品吃瓜探花",
+  "url":"https://www.example54.com/",
+  "description":"54精品吃瓜探花是聚焦城市生活趣味观察与热门话题解析的内容品牌，提供精选资讯点评与生活观察。",
+  "foundingDate":"2021-05-04",
+  "sameAs":["https://www.example54.com/about"],
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"hello@example54.com"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="54精品吃瓜探花 首页">
+      <span class="mark">54</span>
+      <span>54精品吃瓜探花</span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">品牌理念</a>
+      <a href="#topics">热门精选</a>
+      <a href="#insight">话题解析</a>
+      <a href="#people">观察者</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索话题关键词" aria-label="搜索话题">
+        <button id="searchBtn" type="button" aria-label="搜索">🔍</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="wrap nav-mobile" id="navMobile">
+    <a href="#about">品牌理念</a>
+    <a href="#topics">热门精选</a>
+    <a href="#insight">话题解析</a>
+    <a href="#people">观察者</a>
+    <a href="#faq">常见问答</a>
+    <div class="msearch">
+      <input id="mSearchInput" type="search" placeholder="搜索话题关键词" aria-label="移动端搜索话题">
+      <button id="mSearchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">生活观察 · 热门话题 · 精选内容</span>
+        <h1 id="heroTitle">54精品吃瓜探花</h1>
+        <p class="lead">在信息过载的时代，我们更愿意慢一点。54精品吃瓜探花以克制、可信的视角，梳理身边正在发生的新鲜事，把碎片化的讨论整理成有脉络、有温度的观察笔记，让每一次阅读都值得。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#topics">浏览热门精选</a>
+          <a class="btn ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,280+</strong><small>精选话题档案</small></div>
+          <div><strong>36</strong><small>城市生活观察站</small></div>
+          <div><strong>98%</strong><small>读者内容满意度</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="54精品吃瓜探花的编辑团队在城市咖啡馆讨论热门话题" loading="lazy" width="900" height="600">
+        <div class="hero-badge"><i></i>本周新增 42 条话题观察</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="aboutTitle">把吃瓜变成一场有条理的生活观察</h2>
+        <p>54精品吃瓜探花并不追逐喧嚣，我们相信每个热门话题背后，都藏着值得被认真对待的生活切面。团队以编辑部的严谨与朋友间的坦诚，记录城市里流动的情绪与观点。</p>
+      </div>
+      <div class="value-grid">
+        <article class="value-card">
+          <div class="icon">观</div>
+          <h3>温和的观察者</h3>
+          <p>不站队、不起哄，用事实和细节还原一个话题的全貌，帮助读者在讨论中保持自己的判断力。</p>
+        </article>
+        <article class="value-card">
+          <div class="icon">选</div>
+          <h3>克制地精选</h3>
+          <p>每天有无数信息涌现，我们只保留那些与日常生活真实相关、能带来启发的内容，拒绝无效噪音。</p>
+        </article>
+        <article class="value-card">
+          <div class="icon">解</div>
+          <h3>有脉络的解析</h3>
+          <p>从起因、发酵到延展，梳理话题的来龙去脉，让「吃瓜」不止于表面，而是理解人与人之间的关系。</p>
+        </article>
+        <article class="value-card">
+          <div class="icon">伴</div>
+          <h3>长期陪伴</h3>
+          <p>我们希望成为读者茶余饭后愿意打开的那一页，在轻松中获得信息，在阅读中保持好奇。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">热门精选</span>
+        <h2 id="topicsTitle">本周值得一看的话题档案</h2>
+        <p>从城市街角到线上社区，这些话题正在被讨论。点击标签筛选，找到你感兴趣的观察方向。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="话题标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="city" type="button">城市生活</button>
+        <button class="chip" data-filter="culture" type="button">文化观察</button>
+        <button class="chip" data-filter="people" type="button">人物故事</button>
+        <button class="chip" data-filter="trend" type="button">趋势解读</button>
+      </div>
+      <div class="topic-grid" id="topicGrid">
+        <article class="topic-card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=65" alt="城市夜晚街头人群与灯光，对应城市生活话题观察" loading="lazy" width="700" height="440">
+          <div class="topic-body">
+            <span class="topic-tag">城市生活</span>
+            <h3>夜宵街区的烟火气，正在被重新定义</h3>
+            <p>越来越多年轻人把夜宵摊当成社交客厅，摊主与食客之间的默契，构成了一种新的城市关系样本。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" data-count="128">👍 <span>128</span></button>
+              <span>12月2日</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="culture">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=65" alt="书店内读者安静阅读的场景，对应文化观察话题" loading="lazy" width="700" height="440">
+          <div class="topic-body">
+            <span class="topic-tag">文化观察</span>
+            <h3>社区书店的周末，为什么又热闹起来了</h3>
+            <p>当阅读重新回到线下，小书店用分享会和手冲咖啡，把陌生人聚成一个个有温度的角落。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" data-count="96">👍 <span>96</span></button>
+              <span>12月1日</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="people">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=65" alt="年轻团队围坐交流分享的场景，对应人物故事话题" loading="lazy" width="700" height="440">
+          <div class="topic-body">
+            <span class="topic-tag">人物故事</span>
+            <h3>从写字楼到市集，一位设计师的转身</h3>
+            <p>她辞去稳定工作，在周末市集支起摊位，用手作讲述自己与城市的关系，也重新找回节奏。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" data-count="154">👍 <span>154</span></button>
+              <span>11月30日</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="trend">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=65" alt="人们在咖啡店使用电脑讨论趋势的场景，对应趋势解读话题" loading="lazy" width="700" height="440">
+          <div class="topic-body">
+            <span class="topic-tag">趋势解读</span>
+            <h3>短内容之外，长阅读正在悄悄回归</h3>
+            <p>当信息密度成为新的稀缺品，一部分读者开始主动寻找更完整的叙述，这也让内容创作者重新思考表达方式。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" data-count="87">👍 <span>87</span></button>
+              <span>11月29日</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=65" alt="城市公园里散步的人与绿色草地，对应城市生活观察" loading="lazy" width="700" height="440">
+          <div class="topic-body">
+            <span class="topic-tag">城市生活</span>
+            <h3>口袋公园流行，午休有了新的打开方式</h3>
+            <p>写字楼缝隙里的小绿地，成为上班族短暂放空的去处。空间虽小，却承载着真实的松弛感。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" data-count="112">👍 <span>112</span></button>
+              <span>11月28日</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="culture">
+          <img src="https://images.unsplash.com/photo-1499364615650-ec38552f4f34?auto=format&fit=crop&w=700&q=65" alt="展览现场观众欣赏艺术作品的场景，对应文化观察话题" loading="lazy" width="700" height="440">
+          <div class="topic-body">
+            <span class="topic-tag">文化观察</span>
+            <h3>小型展览的走红，是审美还是社交</h3>
+            <p>当看展成为一种周末日常，展览本身也在变化。我们和几位策展人聊了聊，听到了不同的答案。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" data-count="73">👍 <span>73</span></button>
+              <span>11月27日</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的话题，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">话题解析</span>
+        <h2 id="insightTitle">我们如何理解一个正在发酵的话题</h2>
+        <p>54精品吃瓜探花把每个热门事件拆成四个层次，帮助读者在纷杂的观点里找到自己的位置。</p>
+      </div>
+      <div class="split">
+        <div class="insight-list">
+          <article class="insight">
+            <span class="num">01</span>
+            <div>
+              <h3>先还原事实</h3>
+              <p>时间、地点、人物与经过，尽可能完整地呈现背景，避免断章取义式的传播。</p>
+            </div>
+          </article>
+          <article class="insight">
+            <span class="num">02</span>
+            <div>
+              <h3>再理解情绪</h3>
+              <p>讨论背后的情绪往往比观点更重要。理解为什么有人在意，才谈得上真正的沟通。</p>
+            </div>
+          </article>
+          <article class="insight">
+            <span class="num">03</span>
+            <div>
+              <h3>后梳理脉络</h3>
+              <p>把零散的信息串成线索，看清话题从何而来、往何处去，避免被单一视角带走。</p>
+            </div>
+          </article>
+          <article class="insight">
+            <span class="num">04</span>
+            <div>
+              <h3>留出判断空间</h3>
+              <p>我们提供信息与视角，但不替代读者思考。保持开放，是长期观察的基本姿态。</p>
+            </div>
+          </article>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="办公桌上摊开的笔记本与笔记，象征话题解析的梳理过程" loading="lazy" width="800" height="600" style="border-radius:18px;box-shadow:var(--shadow)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观察者</span>
+        <h2 id="peopleTitle">在幕后整理线索的人</h2>
+        <p>一支小而稳的编辑团队，用各自的生活经验，支撑起54精品吃瓜探花的内容底色。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="54精品吃瓜探花主编林知夏的肖像照片" loading="lazy" width="200" height="200">
+          <h3>林知夏</h3>
+          <div class="role">主编 · 城市观察</div>
+          <p>十年媒体经验，擅长把复杂议题写成普通人读得懂的故事，关注城市更新与社区生活。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="54精品吃瓜探花内容编辑周屿的肖像照片" loading="lazy" width="200" height="200">
+          <h3>周屿</h3>
+          <div class="role">内容编辑 · 文化观察</div>
+          <p>喜欢逛展与旧书店，负责文化类话题的选题与访谈，相信细节里藏着最真实的答案。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="54精品吃瓜探花趋势研究员陈默的肖像照片" loading="lazy" width="200" height="200">
+          <h3>陈默</h3>
+          <div class="role">趋势研究员 · 数据解读</div>
+          <p>用数据看讨论的变化，关注内容消费与社交行为的趋势，为选题提供理性支撑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于54精品吃瓜探花，你可能想知道</h2>
+        <p>如果你对内容取向、更新节奏或合作方式有疑问，可以先看看这里的说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">54精品吃瓜探花主要关注哪些内容？<span class="sign">+</span></button>
+          <div class="faq-a"><p>我们主要围绕城市生活、文化观察、人物故事与趋势解读四个方向，挑选正在被讨论的话题进行梳理与点评，强调信息的完整性与阅读的舒适度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容更新频率是怎样的？<span class="sign">+</span></button>
+          <div class="faq-a"><p>通常每周更新三到五篇话题观察，遇到重要节点会增加解析特辑。所有内容都会在网站上保留归档，方便回看与检索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何筛选感兴趣的话题？<span class="sign">+</span></button>
+          <div class="faq-a"><p>你可以使用页面顶部的搜索框输入关键词，也可以点击热门精选区域的标签进行筛选，系统会即时显示匹配结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否接受读者投稿或线索提供？<span class="sign">+</span></button>
+          <div class="faq-a"><p>欢迎。我们会在核实后对有价值的线索进行跟进。你可以通过页脚的邮箱与我们联系，简要说明话题背景与来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">订阅每周观察简报</h2>
+        <p>每周一封，汇总当周值得回看的话题解析与编辑推荐。不打扰，只在你愿意的时候出现。</p>
+        <form class="cta-form" id="ctaForm">
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn" type="submit">立即订阅</button>
+        </form>
+        <p class="form-note" id="formNote"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>54精品吃瓜探花</h3>
+        <p>一个专注于城市生活趣味观察与热门话题解析的内容品牌。我们相信，理性与好奇可以并存，吃瓜也可以有分寸。</p>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#topics">城市生活</a></li>
+          <li><a href="#topics">文化观察</a></li>
+          <li><a href="#topics">人物故事</a></li>
+          <li><a href="#topics">趋势解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#people">编辑团队</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="mailto:hello@example54.com">hello@example54.com</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 54精品吃瓜探花 · 保留所有权利</span>
+      <span>内容仅供交流参考，倡导理性讨论</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端菜单 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navMobile = document.getElementById('navMobile');
+  menuToggle.addEventListener('click', function(){
+    var open = navMobile.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  navMobile.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navMobile.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.topic-card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+  var currentKeyword = '';
+
+  function applyFilters(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var keyOk = !currentKeyword || text.indexOf(currentKeyword) > -1;
+      if(catOk && keyOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  function doSearch(value){
+    currentKeyword = value.trim().toLowerCase();
+    applyFilters();
+    if(currentKeyword){
+      showToast('已为你筛选含「' + value.trim() + '」的话题');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    doSearch(document.getElementById('searchInput').value);
+  });
+  document.getElementById('searchInput').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(this.value); }
+  });
+  document.getElementById('mSearchBtn').addEventListener('click', function(){
+    doSearch(document.getElementById('mSearchInput').value);
+    navMobile.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded','false');
+    menuToggle.textContent = '☰';
+  });
+  document.getElementById('mSearchInput').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(this.value); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? num + 1 : num - 1;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  var formNote = document.getElementById('formNote');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(ok){
+      formNote.textContent = '订阅成功！下一封观察简报将发送至 ' + email;
+      showToast('订阅成功，感谢关注');
+      ctaForm.reset();
+    } else {
+      formNote.textContent = '请检查邮箱格式后再提交。';
+      showToast('邮箱格式有误');
+    }
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  });
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
